@@ -1,0 +1,7 @@
+{
+  "description": "Fitpulse Smart Fitness App",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "name": "Fitpulse"
+}
